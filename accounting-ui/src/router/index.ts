@@ -1,3 +1,4 @@
+// Modified for HengLedger to update browser tab titles.
 import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
 import Layout from '@/layout/index.vue'
 
@@ -175,8 +176,8 @@ const router = createRouter({
 })
 
 router.afterEach((to) => {
-  const title = (to.meta?.title as string) || '智能账务核心系统'
-  document.title = `${title} - FIN-Core`
+  const title = to.meta.title
+  document.title = typeof title === 'string' && title ? `${title} - 衡账台` : '衡账台'
 })
 
 export default router

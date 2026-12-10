@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Modified for HengLedger to update the project display metadata. -->
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -8,8 +9,8 @@
     <artifactId>accounting</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
-    <name>accounting</name>
-    <description>FIN-Core 金融账务核心系统</description>
+    <name>衡账台（HengLedger）</name>
+    <description>衡账台企业账务与对账系统</description>
 
     <modules>
         <module>accounting-api</module>

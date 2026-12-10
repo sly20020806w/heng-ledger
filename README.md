@@ -1,7 +1,7 @@
 <div align="center">
 
-# 🏦 FIN-Core · 金融级智能账务核心系统
-### Smart Accounting Engine
+# 衡账台（HengLedger）
+### 企业账务与对账系统
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![JDK](https://img.shields.io/badge/JDK-17%20%7C%2021-orange.svg)](https://adoptium.net/)
@@ -18,6 +18,8 @@
 [English](README_EN.md) | [简体中文](README.md) | [快速上手](#quick-start) | [贡献指南](CONTRIBUTING.md) | [架构设计](docs/)
 
 </div>
+
+衡账台基于 [KayCheung 的 FIN-Core](https://github.com/KayCheung/accounting) 开发。本派生版调整了项目名称、管理后台标识和本地使用说明。原项目采用 [Apache License 2.0](LICENSE)。
 
 ---
 
@@ -198,10 +200,9 @@ accounting
 
 本项目提供开箱即用的一键部署套件，预置了所有数据库表结构、基础字典数据、Nacos 配置中心和 XXL-JOB 任务。
 
-#### 1. 克隆代码仓库
+#### 1. 进入本地项目目录
 ```bash
-git clone https://github.com/KayCheung/accounting.git
-cd accounting
+cd heng-ledger
 ```
 
 #### 2. 一键启动基础设施与全栈服务

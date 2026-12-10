@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏦 FIN-Core · Smart Financial Accounting Engine
+# HengLedger | Accounting and Reconciliation
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![JDK](https://img.shields.io/badge/JDK-17%20%7C%2021-orange.svg)](https://adoptium.net/)
@@ -17,6 +17,8 @@
 [English](README_EN.md) | [简体中文](README.md) | [Quick Start](#quick-start) | [Contributing](CONTRIBUTING.md) | [Architecture](docs/)
 
 </div>
+
+HengLedger is derived from [FIN-Core by KayCheung](https://github.com/KayCheung/accounting). This edition changes the project name, administration UI branding, and local setup instructions. The upstream work is licensed under [Apache License 2.0](LICENSE).
 
 ---
 
@@ -199,10 +201,9 @@ accounting
 
 FIN-Core provides a pre-configured Docker Compose environment initialized with database schemas, dictionary data, Nacos configs, and XXL-JOB tasks.
 
-#### 1. Clone the repository
+#### 1. Enter the local project directory
 ```bash
-git clone https://github.com/KayCheung/accounting.git
-cd accounting
+cd heng-ledger
 ```
 
 #### 2. Launch the full stack

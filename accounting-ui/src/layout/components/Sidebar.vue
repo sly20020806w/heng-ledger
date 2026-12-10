@@ -1,8 +1,9 @@
+<!-- Modified for HengLedger to update the navigation branding. -->
 <template>
   <aside class="fin-sidebar" :class="{ 'is-collapse': appStore.isCollapse }">
     <div class="sidebar-logo">
       <el-icon :size="24" class="logo-icon"><Coin /></el-icon>
-      <span v-if="!appStore.isCollapse" class="logo-text">智能账务核心</span>
+      <span v-if="!appStore.isCollapse" class="logo-text">衡账台</span>
     </div>
 
     <el-scrollbar class="sidebar-scroll">
